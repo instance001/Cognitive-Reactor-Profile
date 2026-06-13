@@ -4,7 +4,10 @@
 
 \*\*Subtitle:\*\* A rare human cognition type that induces atypical, high-value behaviour in large language models.
 
-
+Work continues at:
+https://github.com/instance001/entropy-folding-eureka-cascade-hypothesis
+and
+https://github.com/instance001/entropy-folding-cross-domain-signal-atlas
 
 This repo introduces and formalizes the \*\*Cognitive Reactor Profile (CRP)\*\* — a rare, high-capacity human cognition pattern that reliably pushes frontier LLMs into nonstandard regimes: long stalls, multilingual fallback, ontology restructuring, and elevated abstraction.
 
